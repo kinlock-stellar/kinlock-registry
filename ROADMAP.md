@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Last updated** | 2026-12-08 (chore/rebrand-kinlock-stellar: Rebrand docs, CODEOWNERS, and workflows to kinlock-stellar / king-daveed; sync canonical docs) |
+| **Last updated** | 2026-12-08 (docs/schema-reference-parity: Add SCHEMA_REFERENCE.md verified against JSON schemas and scripts/registry.ts with parity test suite) |
 | **Docs baseline** | v0.3, worldwide scope (`PRD.md`, `ARCHITECTURE.md`, `ARCHITECTURE_ESSENTIALS.md`, `AGENTS.md`, `CLAUDE.md`, `project_structure.md`) |
 | **Current phase** | Phase 0 (Foundations) → starting Phase 1 (M0 Validate) |
 | **Readiness** | See [§3](#3-progress-snapshot) |
@@ -544,6 +544,7 @@ Newest first. One entry per PR. Required for every contribution (see §2).
 
 | Date | PR / ref | Repo | Rows touched | Summary |
 |---|---|---|---|---|
+| 2026-12-08 | `docs/schema-reference-parity` (#5) | registry | no row changes | Added `SCHEMA_REFERENCE.md` documenting every field, pattern, length, enum, and validator-only rule across `schemas/payee.schema.json`, `schemas/attester.schema.json`, `schemas/supported-countries.schema.json`, and `scripts/registry.ts`, plus `scripts/schema-docs.test.ts` asserting automated schema/doc parity in CI. |
 | 2026-12-08 | `chore/rebrand-kinlock-stellar` | registry | no row changes | Rebrand docs, CODEOWNERS, and workflows to kinlock-stellar / king-daveed; sync canonical docs |
 | 2026-11-01 | `fix/scorecard-hardening` | registry | M1-53 DONE | OpenSSF Scorecard hardening: pinned malware-scan.yml actions to commit SHAs and semgrep to 1.136.0 (Pinned-Dependencies); enriched SECURITY.md with vulnerability reporting instructions and response/disclosure timelines. All 48 tests and schema validations pass. |
 | 2026-11-01 | `docs/drips-wave-application` | registry | no row changes | Added dedicated DRIPS_WAVE.md application and review summary document for the Drips Wave Stellar program review panel, detailing payee metadata schema architecture, on-chain match CI, testing hygiene, and maintainers. Added Maintainers table, Community & Discussions, and Contributors badge to README.md. |
