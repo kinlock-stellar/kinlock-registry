@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Last updated** | 2026-12-08 (chore/rebrand-kinlock-stellar: Rebrand docs, CODEOWNERS, and workflows to kinlock-stellar / king-daveed; sync canonical docs) |
+| **Last updated** | 2026-12-08 (test/hash-property-and-depth-cap: Add property tests for canonical JSON hashing, payeeId, and MAX_ANCESTOR_DEPTH=64 cap) |
 | **Docs baseline** | v0.3, worldwide scope (`PRD.md`, `ARCHITECTURE.md`, `ARCHITECTURE_ESSENTIALS.md`, `AGENTS.md`, `CLAUDE.md`, `project_structure.md`) |
 | **Current phase** | Phase 0 (Foundations) → starting Phase 1 (M0 Validate) |
 | **Readiness** | See [§3](#3-progress-snapshot) |
@@ -544,6 +544,7 @@ Newest first. One entry per PR. Required for every contribution (see §2).
 
 | Date | PR / ref | Repo | Rows touched | Summary |
 |---|---|---|---|---|
+| 2026-12-08 | `test/hash-property-and-depth-cap` (#3) | registry | no row changes | Exported `MAX_ANCESTOR_DEPTH` and `findTree` from `scripts/hash.ts` (preserving CLI behavior) and added `scripts/hash.property.test.ts` with deterministic property tests for `canonicalize`, `metaHash`, `prettyCanonical`, `payeeId` across 100 Unicode multi-country records plus `findTree` termination boundary tests at depths 63 and 64. |
 | 2026-12-08 | `chore/rebrand-kinlock-stellar` | registry | no row changes | Rebrand docs, CODEOWNERS, and workflows to kinlock-stellar / king-daveed; sync canonical docs |
 | 2026-11-01 | `fix/scorecard-hardening` | registry | M1-53 DONE | OpenSSF Scorecard hardening: pinned malware-scan.yml actions to commit SHAs and semgrep to 1.136.0 (Pinned-Dependencies); enriched SECURITY.md with vulnerability reporting instructions and response/disclosure timelines. All 48 tests and schema validations pass. |
 | 2026-11-01 | `docs/drips-wave-application` | registry | no row changes | Added dedicated DRIPS_WAVE.md application and review summary document for the Drips Wave Stellar program review panel, detailing payee metadata schema architecture, on-chain match CI, testing hygiene, and maintainers. Added Maintainers table, Community & Discussions, and Contributors badge to README.md. |
