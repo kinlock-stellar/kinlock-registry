@@ -150,7 +150,7 @@ meta_hash 4c62af9d86c73d0a0f3733c76741ae1d1206e439daf7d1ee7fa0d4f167b8ed24
    - `meta_hash`: The 32-byte hex hash output from `pnpm hash`.
 2. **Open Pull Request:**
    - Commit the new JSON file to a branch and push to your fork.
-   - Open a pull request against `Kinlock-Org/kinlock-registry`.
+   - Open a pull request against `kinlock-stellar/kinlock-registry`.
    - Title format: `payee(<country>): add <display_name>`
    - Link the on-chain testnet registration transaction in the PR description.
 3. **Automated CI Review:**

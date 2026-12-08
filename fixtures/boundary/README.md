@@ -1,6 +1,6 @@
 # Registry Validator Boundary Fixture Corpus
 
-> Requirement `REG-boundary`, Roadmap row `M1-40` (`Kinlock-Org/kinlock-registry#15`).  
+> Requirement `REG-boundary`, Roadmap row `M1-40` (`kinlock-stellar/kinlock-registry#15`).  
 > Proves edge cases, decimal handling, Unicode / RTL compatibility, and schema rejection boundaries.
 
 ---

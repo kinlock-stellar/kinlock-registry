@@ -1,9 +1,6 @@
-# Verified 2026-10-27 (M1-28): all three teams below exist (confirmed via
-# `gh api orgs/Kinlock-Org/teams`) and `require_code_owner_review` is live on this
-# repo's branch ruleset (confirmed via `gh api .../rulesets`), so these assignments
-# are actually enforced, not aspirational.
-*                         @Kinlock-Org/maintainers
-/payees/**                 @Kinlock-Org/attesters
-/attesters/**              @Kinlock-Org/maintainers
-/supported-countries.json  @Kinlock-Org/maintainers
-/schemas/**                @Kinlock-Org/maintainers
+# Code owners for kinlock-stellar/kinlock-registry
+*                         @king-daveed
+/payees/**                 @king-daveed
+/attesters/**              @king-daveed
+/supported-countries.json  @king-daveed
+/schemas/**                @king-daveed
