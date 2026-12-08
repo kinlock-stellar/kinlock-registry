@@ -4,10 +4,12 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0
     groups:
       # codeql.yml's init/analyze steps must stay on the same codeql-action version
       # (CodeQL refuses to run otherwise). Bumping them separately broke CI in

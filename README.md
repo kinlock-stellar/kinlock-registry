@@ -1,14 +1,14 @@
 # kinlock-registry
 
-[![Validate](https://github.com/Kinlock-Org/kinlock-registry/actions/workflows/validate.yml/badge.svg)](https://github.com/Kinlock-Org/kinlock-registry/actions/workflows/validate.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Kinlock-Org/kinlock-registry/badge)](https://scorecard.dev/viewer/?uri=github.com/Kinlock-Org/kinlock-registry)
+[![Validate](https://github.com/kinlock-stellar/kinlock-registry/actions/workflows/validate.yml/badge.svg)](https://github.com/kinlock-stellar/kinlock-registry/actions/workflows/validate.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/kinlock-stellar/kinlock-registry/badge)](https://scorecard.dev/viewer/?uri=github.com/kinlock-stellar/kinlock-registry)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 The public payee and attester registry: one JSON file per verified payee, the schemas that bind them, and the hash and policy checks that tie them to the on-chain contract. Data only — no application code.
 
 > **Status: tooling is live, data is not.** Validation, canonical hashing, the scheduled on-chain match check, and the attester readiness script all work. `supported-countries.json` is **empty** and `payees/` and `attesters/` hold no real records: the three countries you see (KE, NG, PH) live under `fixtures/` and exist to test the pipeline against the testnet contract. Real entries need the M0 supported-countries policy (`M0-17`) and a named attester's reviewed PR. See `ROADMAP.md` (`M1-24`..`M1-29`).
 
-**Try it live (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-org.github.io](https://kinlock-org.github.io)
+**Try it live (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io)
 
 ## What's here
 
@@ -62,20 +62,19 @@ You don't, on your own initiative. A named attester who has verified the institu
 
 | Name | Role | GitHub | Contact |
 |---|---|---|---|
-| Adenike Ajala | Core Maintainer (Smart Contracts & Protocol) | [@abrcrmb](https://github.com/abrcrmb) | [Email](mailto:adenikeajala2018@gmail.com) |
-| Ayobami Yazar | Core Maintainer (Full-Stack & Integrations) | [@YazarAyobami](https://github.com/YazarAyobami) | [Email](mailto:Yazarayobami76@gmail.com) |
+| king-daveed | Core Maintainer | [@king-daveed](https://github.com/king-daveed) | [Email](mailto:davidayobami123@gmail.com) |
 
 ## Community & Discussions
 
-- **Discussions:** [GitHub Discussions](https://github.com/Kinlock-Org/kinlock-registry/discussions)
-- **Documentation Portal:** [kinlock-org.github.io](https://kinlock-org.github.io)
+- **Discussions:** [GitHub Discussions](https://github.com/kinlock-stellar/kinlock-registry/discussions)
+- **Documentation Portal:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io)
 - **Report Security Vulnerabilities:** Follow [`SECURITY.md`](SECURITY.md)
 
 ## Contributors
 
 Thanks to everyone who has contributed to Kinlock!
 
-[![Contributors](https://contrib.rocks/image?repo=Kinlock-Org/kinlock-registry)](https://github.com/Kinlock-Org/kinlock-registry/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kinlock-stellar/kinlock-registry)](https://github.com/kinlock-stellar/kinlock-registry/graphs/contributors)
 
 ## Read first
 
@@ -85,6 +84,6 @@ Thanks to everyone who has contributed to Kinlock!
 - [`ATTESTER_CHECKLIST.md`](ATTESTER_CHECKLIST.md): onboarding steps and the readiness script
 - [`docs/ATTESTER_GUIDE.md`](docs/ATTESTER_GUIDE.md): step-by-step guide from account readiness to `meta_hash` to review
 
-Docs in `docs/` are read-only copies synced from [Kinlock-Org/.github](https://github.com/Kinlock-Org/.github).
+Docs in `docs/` are read-only copies synced from [kinlock-stellar/.github](https://github.com/kinlock-stellar/.github).
 
-Found a documentation gap (missing, unclear, or outdated docs)? File it at [Kinlock-Org.github.io](https://github.com/Kinlock-Org/Kinlock-Org.github.io/issues/new/choose) with `area:registry`, the org's documentation hub, not here.
+Found a documentation gap (missing, unclear, or outdated docs)? File it at [kinlock-stellar.github.io](https://github.com/kinlock-stellar/kinlock-stellar.github.io/issues/new/choose) with `area:registry`, the org's documentation hub, not here.

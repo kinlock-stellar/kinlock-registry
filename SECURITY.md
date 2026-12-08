@@ -1,12 +1,11 @@
 # Security
 
-Please report vulnerabilities privately. Policy: [Kinlock-Org/.github SECURITY.md](https://github.com/Kinlock-Org/.github/blob/main/SECURITY.md).
+Please report vulnerabilities privately. Policy: [kinlock-stellar/.github SECURITY.md](https://github.com/kinlock-stellar/.github/blob/main/SECURITY.md).
 
 ## Reporting a Vulnerability
 
 Kinlock maintains an immutable registry binding off-chain payee metadata to Soroban smart contracts. If you discover a security vulnerability, schema evasion, or privacy defect, **do not open a public issue.** Report it privately through GitHub's "Report a vulnerability" (Private Security Advisories) on this repository, or email the maintainers directly:
-- `adenikeajala2018@gmail.com`
-- `Yazarayobami76@gmail.com`
+- `davidayobami123@gmail.com`
 
 ## Response & Disclosure Timelines
 

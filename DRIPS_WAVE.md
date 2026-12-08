@@ -1,8 +1,8 @@
 # Kinlock Registry — Drips Wave Application & Review Summary
 
 > Program: [Stellar Wave on Drips Network](https://www.drips.network/wave/stellar) (backed by the Stellar Development Foundation)  
-> Organization: [`Kinlock-Org`](https://github.com/Kinlock-Org)  
-> Repository: `Kinlock-Org/kinlock-registry` (Public Payee & Attester Registry)
+> Organization: [`kinlock-stellar`](https://github.com/kinlock-stellar)  
+> Repository: `kinlock-stellar/kinlock-registry` (Public Payee & Attester Registry)
 
 This document provides a single-page executive and technical summary for the Drips Wave review panel evaluating Kinlock for inclusion in the Stellar Wave Program.
 
@@ -26,7 +26,7 @@ This document provides a single-page executive and technical summary for the Dri
 | Resource | Link / Reference |
 |---|---|
 | **Live Web App (Testnet)** | [kinlock-app.vercel.app](https://kinlock-app.vercel.app) |
-| **Documentation Hub** | [kinlock-org.github.io](https://kinlock-org.github.io) |
+| **Documentation Hub** | [kinlock-stellar.github.io](https://kinlock-stellar.github.io) |
 | **Contract ID (Testnet)** | [`CCSHDQFRYFC3AHV5NE6ULQW6X2CMG5RPANBORDXJGSUD6UKECASJQBRI`](https://stellar.expert/explorer/testnet/contract/CCSHDQFRYFC3AHV5NE6ULQW6X2CMG5RPANBORDXJGSUD6UKECASJQBRI) |
 | **Admin Address (2-of-3 Multisig)** | `GDFOEZ673H2FMB4UUD57BPR76PJJQJCK7U2LND25QW5377Y6VUGKCWPV` |
 | **Allowlisted USDC SAC Address** | `CAQCFVLOBWSG3DRR6CE67D5Q46MVAJWJ2K7G4GB5T3D56D3N25T7P2N6` |
@@ -37,7 +37,7 @@ This document provides a single-page executive and technical summary for the Dri
 
 ## 3. Reviewer Checklist & Repository Hygiene
 
-- [x] **Hosted under Organization:** [`Kinlock-Org`](https://github.com/Kinlock-Org)
+- [x] **Hosted under Organization:** [`kinlock-stellar`](https://github.com/kinlock-stellar)
 - [x] **Permissive License:** Apache-2.0 ([`LICENSE`](LICENSE))
 - [x] **Branch Protection:** Enforced on `main` (peer reviews required, required checks passing)
 - [x] **Continuous Integration (CI):** Green GitHub Actions running Biome linting, TypeScript `tsc`, Vitest test runner, and strict schema validation (`pnpm validate`)
@@ -63,8 +63,8 @@ Issues for external contributors follow a strict three-tier complexity mapping a
 
 > **Task Safety Rule:** Under `AGENTS.md`, no payee may be added on an agent's initiative. Additions come strictly from verified attesters through reviewed PRs. Wave tasks focus on validation harnesses, schema tooling, and offline verification scripts.
 
-- **Active Bounty Issues:** [Kinlock Registry Wave Issues](https://github.com/Kinlock-Org/kinlock-registry/issues?q=is%3Aissue+is%3Aopen+label%3Adrips-wave%2Cwave)
-- **Contribution Guide:** [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`docs/wave-issue-format.md`](https://github.com/Kinlock-Org/.github/blob/main/docs/wave-issue-format.md)
+- **Active Bounty Issues:** [Kinlock Registry Wave Issues](https://github.com/kinlock-stellar/kinlock-registry/issues?q=is%3Aissue+is%3Aopen+label%3Adrips-wave%2Cwave)
+- **Contribution Guide:** [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`docs/wave-issue-format.md`](https://github.com/kinlock-stellar/.github/blob/main/docs/wave-issue-format.md)
 
 ---
 
@@ -72,5 +72,4 @@ Issues for external contributors follow a strict three-tier complexity mapping a
 
 | Name | Role | GitHub | Contact |
 |---|---|---|---|
-| Ayobami Yazar | Core Maintainer (Full-Stack & Integrations) | [@YazarAyobami](https://github.com/YazarAyobami) | [Email](mailto:Yazarayobami76@gmail.com) |
-| Adenike Ajala | Core Maintainer (Smart Contracts & Protocol) | [@abrcrmb](https://github.com/abrcrmb) | [Email](mailto:adenikeajala2018@gmail.com) |
+| king-daveed | Core Maintainer | [@king-daveed](https://github.com/king-daveed) | [Email](mailto:davidayobami123@gmail.com) |
